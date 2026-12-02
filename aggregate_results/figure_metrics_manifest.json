@@ -1,0 +1,914 @@
+{
+  "manifest_version": "V9.0_SSOT_LOCKED",
+  "generated_from": [
+    "results/MASTER_ROUTEA_RESULTS_LOCKED.json",
+    "results/AB_STRENGTHENING_LOCKED.json",
+    "qa_g05_g36_adv/DATA_PROVENANCE_LOCK.json"
+  ],
+  "cohorts": {
+    "combined_unique_patients": 10766,
+    "vitaldb_primary_n": 5149,
+    "vitaldb_allcomers_n": 5167,
+    "vitaldb_dev_n": 4119,
+    "vitaldb_test_n": 1030,
+    "mimic_primary_n": 5617,
+    "mimic_dev_n": 4493,
+    "mimic_test_n": 1124
+  },
+  "vitaldb_primary_summary": {
+    "stage_metrics": {
+      "train_oof": {
+        "M0": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.6790944753187316,
+          "auprc": 0.18956120146012237,
+          "brier": 0.05419678760200507,
+          "log_loss": 0.2123737284561146,
+          "citl": -0.0006633029178079661,
+          "cal_slope": 1.0065688797455878
+        },
+        "M1": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8408503141912752,
+          "auprc": 0.39044288291201484,
+          "brier": 0.04568363390509964,
+          "log_loss": 0.17332846378919142,
+          "citl": -0.00014932148393811268,
+          "cal_slope": 1.0051409944556775
+        },
+        "M2": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8449693073262867,
+          "auprc": 0.3871741442065572,
+          "brier": 0.04563225429476202,
+          "log_loss": 0.17258994293625649,
+          "citl": 0.00027642376345728137,
+          "cal_slope": 1.0036645618506523
+        },
+        "M1_ECG": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8408503141912752,
+          "auprc": 0.39044288291201484,
+          "brier": 0.04568363390509964,
+          "log_loss": 0.17332846378919142,
+          "citl": -0.00014932148393811268,
+          "cal_slope": 1.0051409944556775
+        },
+        "M3": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8449693073262867,
+          "auprc": 0.3871741442065572,
+          "brier": 0.04563225429476202,
+          "log_loss": 0.17258994293625649,
+          "citl": 0.00027642376345728137,
+          "cal_slope": 1.0036645618506523
+        },
+        "M_naive64": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8356888598307363,
+          "auprc": 0.3508489016686477,
+          "brier": 0.04728195078136149,
+          "log_loss": 0.17720057484541962,
+          "citl": -8.842298781127841e-05,
+          "cal_slope": 1.0039364215063076
+        },
+        "M_8pc_ungated": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8449693073262867,
+          "auprc": 0.3871741442065572,
+          "brier": 0.04563225429476202,
+          "log_loss": 0.17258994293625649,
+          "citl": 0.00027642376345728137,
+          "cal_slope": 1.0036645618506523
+        },
+        "M_8pc_xgb": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.8428625912607607,
+          "auprc": 0.38042244851067303,
+          "brier": 0.04595295907633528,
+          "log_loss": 0.17336462188435636,
+          "citl": 8.685907373631035e-05,
+          "cal_slope": 1.0033556700676618
+        },
+        "M_64pc_xgb_only": {
+          "n": 3088,
+          "events": 190,
+          "prevalence": 0.06152849740932642,
+          "entropy_nats": 0.23115268775783018,
+          "auroc": 0.840421706440013,
+          "auprc": 0.3437039417819226,
+          "brier": 0.04757813807183939,
+          "log_loss": 0.1769372108277824,
+          "citl": 3.573473535525146e-05,
+          "cal_slope": 1.0039178329983078
+        }
+      },
+      "cal": {
+        "M0": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.7534578593588418,
+          "auprc": 0.2209984619510653,
+          "brier": 0.05368500846370974,
+          "log_loss": 0.20724841315959988,
+          "citl": -0.017446006507234463,
+          "cal_slope": 1.1653897173321999
+        },
+        "M1": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.9004330403309204,
+          "auprc": 0.400809843833572,
+          "brier": 0.04655582700604236,
+          "log_loss": 0.16429774417610898,
+          "citl": -0.018225445505130902,
+          "cal_slope": 1.1792527615604858
+        },
+        "M2": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.8932264736297828,
+          "auprc": 0.42717861266411356,
+          "brier": 0.04559390352012125,
+          "log_loss": 0.16398229676647702,
+          "citl": 0.004557142527113532,
+          "cal_slope": 1.1996808939637786
+        },
+        "M1_ECG": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.9004330403309204,
+          "auprc": 0.400809843833572,
+          "brier": 0.04655582700604236,
+          "log_loss": 0.16429774417610898,
+          "citl": -0.018225445505130902,
+          "cal_slope": 1.1792527615604858
+        },
+        "M3": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.8932264736297828,
+          "auprc": 0.42717861266411356,
+          "brier": 0.04559390352012125,
+          "log_loss": 0.16398229676647702,
+          "citl": 0.004557142527113532,
+          "cal_slope": 1.1996808939637786
+        },
+        "M_naive64": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.8795889348500516,
+          "auprc": 0.3566839877324341,
+          "brier": 0.0477249067017153,
+          "log_loss": 0.17120337233619023,
+          "citl": 0.02227881360925405,
+          "cal_slope": 1.1851432368484116
+        },
+        "M_8pc_ungated": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.8932264736297828,
+          "auprc": 0.42717861266411356,
+          "brier": 0.04559390352012125,
+          "log_loss": 0.16398229676647702,
+          "citl": 0.004557142527113532,
+          "cal_slope": 1.1996808939637786
+        },
+        "M_8pc_xgb": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.891028955532575,
+          "auprc": 0.4332355071118844,
+          "brier": 0.045396849579008525,
+          "log_loss": 0.16404970702304708,
+          "citl": -0.0036323262584535675,
+          "cal_slope": 1.1998365729118692
+        },
+        "M_64pc_xgb_only": {
+          "n": 1031,
+          "events": 64,
+          "prevalence": 0.06207565470417071,
+          "entropy_nats": 0.23264097049770235,
+          "auroc": 0.8814632885211996,
+          "auprc": 0.38100405302255635,
+          "brier": 0.04745059540193747,
+          "log_loss": 0.1700415358716837,
+          "citl": 0.036190944483760513,
+          "cal_slope": 1.215356257495841
+        }
+      },
+      "locked_test": {
+        "M0": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.686873163605325,
+          "auprc": 0.1699532756847315,
+          "brier": 0.05527579195397328,
+          "log_loss": 0.21670374353693725,
+          "citl": 0.017011447309903026,
+          "cal_slope": 0.9783017457592484
+        },
+        "M1": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.802662464503209,
+          "auprc": 0.3143351690523375,
+          "brier": 0.049404393490670606,
+          "log_loss": 0.1876519434625556,
+          "citl": 0.005312915526188086,
+          "cal_slope": 0.874292401395285
+        },
+        "M2": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.7986736921586973,
+          "auprc": 0.2969911784093961,
+          "brier": 0.05015552273371117,
+          "log_loss": 0.1903943596308746,
+          "citl": 0.02807141505163345,
+          "cal_slope": 0.8488868268369019
+        },
+        "M1_ECG": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.802662464503209,
+          "auprc": 0.3143351690523375,
+          "brier": 0.049404393490670606,
+          "log_loss": 0.1876519434625556,
+          "citl": 0.005312915526188086,
+          "cal_slope": 0.874292401395285
+        },
+        "M3": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.7986736921586973,
+          "auprc": 0.2969911784093961,
+          "brier": 0.05015552273371117,
+          "log_loss": 0.1903943596308746,
+          "citl": 0.02807141505163345,
+          "cal_slope": 0.8488868268369019
+        },
+        "M_naive64": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.7813725972981402,
+          "auprc": 0.26709142802384617,
+          "brier": 0.05156889079744396,
+          "log_loss": 0.19572637652283842,
+          "citl": 0.04974693733620013,
+          "cal_slope": 0.8390907798058845
+        },
+        "M_8pc_ungated": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.7986736921586973,
+          "auprc": 0.2969911784093961,
+          "brier": 0.05015552273371117,
+          "log_loss": 0.1903943596308746,
+          "citl": 0.02807141505163345,
+          "cal_slope": 0.8488868268369019
+        },
+        "M_8pc_xgb": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.8010374091035931,
+          "auprc": 0.30065991584943325,
+          "brier": 0.05008052651367501,
+          "log_loss": 0.18958079418066293,
+          "citl": 0.01325791426137904,
+          "cal_slope": 0.852138027236083
+        },
+        "M_64pc_xgb_only": {
+          "n": 1030,
+          "events": 63,
+          "prevalence": 0.06116504854368932,
+          "entropy_nats": 0.23016123378096087,
+          "auroc": 0.8029250997193086,
+          "auprc": 0.28021521932064514,
+          "brier": 0.050558568268623295,
+          "log_loss": 0.19027554843958472,
+          "citl": 0.048461772953954874,
+          "cal_slope": 0.8925334154496062
+        }
+      }
+    },
+    "fusion_coefficients_m3": {
+      "intercept": 0.0,
+      "beta_clin_logit": 1.0,
+      "beta_waveform_score": 0.0,
+      "cal_gate_gamma": 0.0,
+      "raw_train_beta_wave": 0.0,
+      "k_pca_locked": 8
+    }
+  },
+  "mimic_primary_summary": {
+    "stage_metrics": {
+      "train_oof": {
+        "M0": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.7123747594121562,
+          "auprc": 0.13663113999925924,
+          "brier": 0.04718256216054144,
+          "log_loss": 0.18861152275597348,
+          "citl": -8.31755642859075e-05,
+          "cal_slope": 1.0079915922566811
+        },
+        "M1": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8323278110553486,
+          "auprc": 0.3235265444027456,
+          "brier": 0.0413608615021591,
+          "log_loss": 0.15867698137313305,
+          "citl": 0.0006712572081790311,
+          "cal_slope": 1.0030563290721417
+        },
+        "M2": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8275592250822946,
+          "auprc": 0.3165541120108027,
+          "brier": 0.04170974961079297,
+          "log_loss": 0.16049656698996392,
+          "citl": -8.979510980859293e-05,
+          "cal_slope": 1.003284451571491
+        },
+        "M1_ECG": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8326587879769036,
+          "auprc": 0.32374182074839214,
+          "brier": 0.04135812974235006,
+          "log_loss": 0.1586189983986285,
+          "citl": -0.0001876580258082447,
+          "cal_slope": 1.0002172605901156
+        },
+        "M3": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8280143183494325,
+          "auprc": 0.31693480563921433,
+          "brier": 0.0417039556254848,
+          "log_loss": 0.16041847374885002,
+          "citl": -0.0001866120819346076,
+          "cal_slope": 1.000389961807558
+        },
+        "M_naive64": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8151763711258612,
+          "auprc": 0.2824500656348674,
+          "brier": 0.04266565883648023,
+          "log_loss": 0.164338581736207,
+          "citl": -0.0007285148966997626,
+          "cal_slope": 1.000990633994416
+        },
+        "M_8pc_ungated": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8278866044286152,
+          "auprc": 0.31656660396187586,
+          "brier": 0.04170507684830831,
+          "log_loss": 0.16043295052718676,
+          "citl": 1.8509036395220058e-07,
+          "cal_slope": 1.0007793820223725
+        },
+        "M_8pc_xgb": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8272318457359739,
+          "auprc": 0.31027303815159923,
+          "brier": 0.041684825191186714,
+          "log_loss": 0.16041772738582344,
+          "citl": -0.00028753812714845187,
+          "cal_slope": 1.0036321631622762
+        },
+        "M_64pc_xgb_only": {
+          "n": 3369,
+          "events": 174,
+          "prevalence": 0.051647373107747106,
+          "entropy_nats": 0.20333755862575667,
+          "auroc": 0.8108251038799849,
+          "auprc": 0.26044163596077213,
+          "brier": 0.043263534043879275,
+          "log_loss": 0.16656671039815926,
+          "citl": -0.00019155539846070144,
+          "cal_slope": 1.0030751476068775
+        }
+      },
+      "cal": {
+        "M0": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.7107105912310019,
+          "auprc": 0.2223817635264145,
+          "brier": 0.04659223390863197,
+          "log_loss": 0.18719955932433288,
+          "citl": -0.0057323012718300675,
+          "cal_slope": 1.1471419467583202
+        },
+        "M1": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.824301742659346,
+          "auprc": 0.3530435376851554,
+          "brier": 0.0407650161414971,
+          "log_loss": 0.1586812920877066,
+          "citl": -0.002066290016749739,
+          "cal_slope": 1.048666095399253
+        },
+        "M2": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.8127954165671998,
+          "auprc": 0.35511365821722846,
+          "brier": 0.040934927513682176,
+          "log_loss": 0.16028424729277446,
+          "citl": 0.013848956998060852,
+          "cal_slope": 1.065181472721957
+        },
+        "M1_ECG": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.8247950982732554,
+          "auprc": 0.3520620116183921,
+          "brier": 0.04074715844138559,
+          "log_loss": 0.15856606770056234,
+          "citl": -0.004244962263510718,
+          "cal_slope": 1.0453247462265827
+        },
+        "M3": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.8137980424922416,
+          "auprc": 0.35515240568123096,
+          "brier": 0.040917878429505915,
+          "log_loss": 0.1601386638054917,
+          "citl": 0.012287087914426072,
+          "cal_slope": 1.0616215694249056
+        },
+        "M_naive64": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.7988541417999522,
+          "auprc": 0.3351517878247349,
+          "brier": 0.041816186229220516,
+          "log_loss": 0.16513453621851015,
+          "citl": 0.01892413130910195,
+          "cal_slope": 1.0619688805313099
+        },
+        "M_8pc_ungated": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.8136388955200128,
+          "auprc": 0.3553649432402142,
+          "brier": 0.04092087090439625,
+          "log_loss": 0.16016573443215829,
+          "citl": 0.012775434991045484,
+          "cal_slope": 1.0621326824110362
+        },
+        "M_8pc_xgb": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.8189703190896793,
+          "auprc": 0.3570186046356082,
+          "brier": 0.041058941770806705,
+          "log_loss": 0.16026175824688546,
+          "citl": 0.004880542577962672,
+          "cal_slope": 1.052223941609343
+        },
+        "M_64pc_xgb_only": {
+          "n": 1124,
+          "events": 59,
+          "prevalence": 0.05249110320284697,
+          "entropy_nats": 0.2057858254596043,
+          "auroc": 0.7942229649080926,
+          "auprc": 0.29302977200958924,
+          "brier": 0.042928218921424344,
+          "log_loss": 0.16850634209864174,
+          "citl": 0.007960646086115228,
+          "cal_slope": 1.058135971998327
+        }
+      },
+      "locked_test": {
+        "M0": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.6419745099307756,
+          "auprc": 0.12745476538139572,
+          "brier": 0.047694398245029114,
+          "log_loss": 0.19538784322410263,
+          "citl": 0.019187025210907052,
+          "cal_slope": 0.79436152611942
+        },
+        "M1": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7854855405317978,
+          "auprc": 0.28845980421939227,
+          "brier": 0.04380355762396509,
+          "log_loss": 0.17313102371160988,
+          "citl": 0.010315871188600306,
+          "cal_slope": 0.8173976669787371
+        },
+        "M2": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7949472730801578,
+          "auprc": 0.2853382007571891,
+          "brier": 0.0436466687380647,
+          "log_loss": 0.17142689233487166,
+          "citl": 0.011612511926908015,
+          "cal_slope": 0.855982774566618
+        },
+        "M1_ECG": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7861810183088568,
+          "auprc": 0.28838186641949437,
+          "brier": 0.0438161448812756,
+          "log_loss": 0.1731025208957152,
+          "citl": 0.009216947596748251,
+          "cal_slope": 0.8150538390716399
+        },
+        "M3": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7957397942679691,
+          "auprc": 0.2860162057978302,
+          "brier": 0.043648650460174035,
+          "log_loss": 0.17136780763201326,
+          "citl": 0.011326984242285315,
+          "cal_slope": 0.853506890018775
+        },
+        "M_naive64": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7237821051950574,
+          "auprc": 0.26197065427796773,
+          "brier": 0.044080973595650795,
+          "log_loss": 0.18066086348014068,
+          "citl": 0.012735800392563189,
+          "cal_slope": 0.7937963566893713
+        },
+        "M_8pc_ungated": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7956104030536327,
+          "auprc": 0.28596433559703954,
+          "brier": 0.043648588415620804,
+          "log_loss": 0.17138113974221345,
+          "citl": 0.01155580438620879,
+          "cal_slope": 0.853839286848342
+        },
+        "M_8pc_xgb": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.7963220547324836,
+          "auprc": 0.2757281705330672,
+          "brier": 0.044015558424927895,
+          "log_loss": 0.1726001890706244,
+          "citl": 0.00021953109288039285,
+          "cal_slope": 0.8385301052714
+        },
+        "M_64pc_xgb_only": {
+          "n": 1124,
+          "events": 58,
+          "prevalence": 0.051601423487544484,
+          "entropy_nats": 0.20320381048087457,
+          "auroc": 0.726094973151323,
+          "auprc": 0.2506561052465519,
+          "brier": 0.04464636989942256,
+          "log_loss": 0.18147747776106585,
+          "citl": -0.004560991596072171,
+          "cal_slope": 0.8036626361722046
+        }
+      }
+    },
+    "fusion_coefficients_m3": {
+      "intercept": 0.0017329063221285892,
+      "beta_clin_logit": 1.0010572016012786,
+      "beta_waveform_score": 0.04801059825481119,
+      "cal_gate_gamma": 1.25,
+      "raw_train_beta_wave": 0.03840847860384895,
+      "k_pca_locked": 8
+    }
+  },
+  "normotensive_blind_spot_oot_hc0": {
+    "mimic_all": {
+      "n": 1186,
+      "events": 47,
+      "high_pct": 9.12,
+      "low_pct": 2.41,
+      "rr": 3.78,
+      "joint_aor": 1.63,
+      "ci95": [
+        1.16,
+        2.28
+      ],
+      "p_hc0": 0.005,
+      "covs": "26/26"
+    },
+    "mimic_strict": {
+      "n": 998,
+      "events": 20,
+      "high_pct": 4.5,
+      "low_pct": 1.38,
+      "rr": 3.26,
+      "joint_aor": 1.64,
+      "ci95": [
+        1.05,
+        2.56
+      ],
+      "p_hc0": 0.029,
+      "covs": "24/26"
+    },
+    "vitaldb_all": {
+      "n": 1595,
+      "events": 80,
+      "high_pct": 8.97,
+      "low_pct": 4.1,
+      "rr": 2.19,
+      "joint_aor": 1.51,
+      "ci95": [
+        1.01,
+        2.25
+      ],
+      "p_hc0": 0.044,
+      "covs": "25/26"
+    },
+    "vitaldb_strict": {
+      "n": 1289,
+      "events": 30,
+      "high_pct": 5.16,
+      "low_pct": 1.77,
+      "rr": 2.92,
+      "joint_aor": 2.15,
+      "ci95": [
+        1.1,
+        4.2
+      ],
+      "p_hc0": 0.026,
+      "covs": "24/26"
+    }
+  },
+  "bedside_latency_cpu": {
+    "hardware_cpu": "arm64 (arm, PyTorch 2.9.0)",
+    "latency_single_thread_cpu": {
+      "cpu_threads": 1,
+      "benchmark_cohort": "MIMIC-IV V8 clean open cardiac locked test (gamma=1.25, zero precomputed ECG inputs)",
+      "n_strips_benchmarked": 200,
+      "exact_hadm_id_paired_count": 200,
+      "runtime_failures_observed": 0,
+      "qc_fallbacks_triggered_on_valid_set": 2,
+      "flatline_qc_fail_fallback_verified": true,
+      "flatline_fallback_abs_diff_vs_M2": 0.0,
+      "max_abs_diff_vs_locked_s_waveform_live": 3.912201513855962e-07,
+      "max_abs_diff_vs_locked_M2_live": 8.326672684688674e-17,
+      "max_abs_diff_vs_locked_M3_live": 1.3660934605752573e-09,
+      "step1_lead_qc_filter_znorm": {
+        "median_ms": 0.843,
+        "iqr_ms": [
+          0.734,
+          0.985
+        ],
+        "p95_ms": 1.682,
+        "mean_ms": 0.938
+      },
+      "step2_ecgfounder_5fold_pca_probe": {
+        "median_ms": 37.315,
+        "iqr_ms": [
+          31.719,
+          42.227
+        ],
+        "p95_ms": 49.4,
+        "mean_ms": 37.2
+      },
+      "step3_5fold_m2_platt_active_gate": {
+        "median_ms": 8.104,
+        "iqr_ms": [
+          6.596,
+          10.058
+        ],
+        "p95_ms": 13.911,
+        "mean_ms": 8.807
+      },
+      "total_single_handover_latency": {
+        "median_ms": 46.656,
+        "iqr_ms": [
+          39.687,
+          52.916
+        ],
+        "p95_ms": 62.739,
+        "mean_ms": 46.945
+      },
+      "n_qc_valid_strips_replayed": 198
+    },
+    "latency_4_thread_cpu": {
+      "cpu_threads": 4,
+      "benchmark_cohort": "MIMIC-IV V8 clean open cardiac locked test (gamma=1.25, zero precomputed ECG inputs)",
+      "n_strips_benchmarked": 200,
+      "exact_hadm_id_paired_count": 200,
+      "runtime_failures_observed": 0,
+      "qc_fallbacks_triggered_on_valid_set": 2,
+      "flatline_qc_fail_fallback_verified": true,
+      "flatline_fallback_abs_diff_vs_M2": 0.0,
+      "max_abs_diff_vs_locked_s_waveform_live": 4.700347056019183e-07,
+      "max_abs_diff_vs_locked_M2_live": 8.326672684688674e-17,
+      "max_abs_diff_vs_locked_M3_live": 1.5490304039467162e-09,
+      "step1_lead_qc_filter_znorm": {
+        "median_ms": 0.784,
+        "iqr_ms": [
+          0.705,
+          0.878
+        ],
+        "p95_ms": 1.213,
+        "mean_ms": 0.845
+      },
+      "step2_ecgfounder_5fold_pca_probe": {
+        "median_ms": 56.351,
+        "iqr_ms": [
+          47.183,
+          67.573
+        ],
+        "p95_ms": 85.389,
+        "mean_ms": 58.557
+      },
+      "step3_5fold_m2_platt_active_gate": {
+        "median_ms": 6.279,
+        "iqr_ms": [
+          5.484,
+          7.461
+        ],
+        "p95_ms": 11.296,
+        "mean_ms": 6.867
+      },
+      "total_single_handover_latency": {
+        "median_ms": 63.543,
+        "iqr_ms": [
+          54.16,
+          75.082
+        ],
+        "p95_ms": 95.63,
+        "mean_ms": 66.268
+      },
+      "n_qc_valid_strips_replayed": 198
+    },
+    "mimic_simulated_leadoff_graceful_fallback": [
+      {
+        "ecg_missing_rate_pct": 0,
+        "runtime_failures_observed": 0,
+        "fallback_routing": "100% M3",
+        "gated_auroc_mean": 0.7957,
+        "gated_logloss_mean": 0.1714,
+        "gated_brier_mean": 0.0436
+      },
+      {
+        "ecg_missing_rate_pct": 10,
+        "runtime_failures_observed": 0,
+        "fallback_routing": "10% M2 fallback / 90% M3",
+        "gated_auroc_mean": 0.7957,
+        "gated_logloss_mean": 0.1714,
+        "gated_brier_mean": 0.0436
+      },
+      {
+        "ecg_missing_rate_pct": 25,
+        "runtime_failures_observed": 0,
+        "fallback_routing": "25% M2 fallback / 75% M3",
+        "gated_auroc_mean": 0.7956,
+        "gated_logloss_mean": 0.1714,
+        "gated_brier_mean": 0.0436
+      },
+      {
+        "ecg_missing_rate_pct": 50,
+        "runtime_failures_observed": 0,
+        "fallback_routing": "50% M2 fallback / 50% M3",
+        "gated_auroc_mean": 0.7954,
+        "gated_logloss_mean": 0.1714,
+        "gated_brier_mean": 0.0436
+      },
+      {
+        "ecg_missing_rate_pct": 100,
+        "runtime_failures_observed": 0,
+        "fallback_routing": "100% deterministic M2 fallback",
+        "gated_auroc_mean": 0.7949,
+        "gated_logloss_mean": 0.1714,
+        "gated_brier_mean": 0.0436
+      }
+    ],
+    "vitaldb_real_world_allcomers_fallback": {
+      "n_test_total": 1034,
+      "n_missing_500hz_ecg_routed_to_M2": 4,
+      "runtime_failures": 0,
+      "auroc_M3_with_M2_fallback": 0.8009,
+      "logloss_M3_with_M2_fallback": 0.1909,
+      "cal_slope_M3_with_M2_fallback": 0.864,
+      "auroc_fair64": 0.7812
+    }
+  }
+}
